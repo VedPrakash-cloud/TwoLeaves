@@ -1,0 +1,537 @@
+@font-face{
+    font-family:"Reckless";
+    src: url("./fonts/RecklessCondensedS-TRIAL-Book.woff") format("woff");
+}
+
+@font-face {
+    font-family: "Midnight-regular";
+    src: url("./fonts/midnight-sans-rd-12-medium-trial.otf") format("opentype");
+}
+
+@font-face {
+    font-family: "RobotoMono-regular";
+    src: url("./fonts/RobotoMono-Regular.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "RobotoMono-Medium";
+    src: url("./fonts/RobotoMono-Medium.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Midnight-semi";
+    src: url("./fonts/midnight-sans-rd-12-semibold-trial.otf") format("opentype");
+}
+
+@font-face {
+    font-family: "Figtree";
+    src: url("./fonts/figtree_n4.3c0838aba1701047e60be6a99a1b0a40ce9b8419.woff2") format("woff");
+}
+
+body{
+    background-color: #faf8eb;
+}
+
+
+.shipping{
+    font-family: "RobotoMono-Medium";
+    font-size: 0.750rem;
+    font-weight: 500;
+}
+
+.left-nav{
+    font-family: "Reckless";
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+.right-nav{
+    font-family: "RobotoMono-Medium";
+    font-size: 0.750rem;
+    font-weight: 500;
+}
+
+.hero-carousel {
+    position: relative;
+    align-self: center;
+    height: 90dvh;
+    border-bottom: 1px solid;
+    margin-bottom: 2rem;
+    overflow: hidden;
+}
+
+#slip1:checked ~ div .slides-container2 { transform: translateX(0%); }
+#slip2:checked ~ div .slides-container2 { transform: translateX(-20%); }
+#slip3:checked ~ div .slides-container2 { transform: translateX(-40%); }
+#slip4:checked ~ div .slides-container2 { transform: translateX(-60%); }
+#slip5:checked ~ div .slides-container2 { transform: translateX(-80%); }
+
+
+.overflow-x-hidden {
+    overflow-x: hidden !important;
+    overflow-y: visible !important;
+}
+
+input[type="radio"] {
+    display: none;
+}
+
+.slides-container {
+    display: flex;
+    width: 200%;
+    transition: transform 1s ease-in-out;
+}
+
+#slide1:checked~.slides-container {
+    transform: translateX(0%);
+}
+
+#slide2:checked~.slides-container {
+    transform: translateX(-50%);
+}
+
+
+.first-hero{
+    background-image: url('https://www.twoleavestea.com/cdn/shop/files/cere-memorial_matcha_wide.png?v=1779304660&width=3200');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 2rem;
+    width: 50%;
+}
+.second-hero{
+    background-image: url('https://www.twoleavestea.com/cdn/shop/files/AlpineBerry.webp?v=1774284236&width=3200');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 50%;
+    padding: 2rem;
+}
+.hero-text-1, .hero-text{
+    position: absolute;
+    left:1.5rem;
+    bottom: 3.5rem;
+    height: 50%;
+}
+.hero-text-1 h1, .hero-text h1{
+    font-family: Reckless;
+    font-weight: 300;
+    line-height: 52.5px;
+    text-transform: capitalize;
+}
+
+.hero-text-1 p, .hero-text p{
+    font-family: Figtree;
+    margin-bottom: 1rem;
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+.hero-text-1 button, .hero-text button{
+    font-family: Figtree;
+    font-size: 1.125rem;
+    font-weight: 400;
+}
+
+.hero-text button:hover{
+    border: 1px solid #000;
+    background: #faf8eb;
+    color: #000;
+}
+
+.btn-left:hover, .btn-right:hover{
+    background-color: #2a2857;
+    color: #fff;
+    border: 1px solid transparent;
+}
+
+#check, #close{
+    display: none;
+}
+
+.ham{
+    position: relative;
+    padding: 2rem 0;
+}
+
+.btn{
+    position: absolute;
+    top: 0;
+}
+
+.ham{
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: #ffffff;
+    padding: 20px;
+    height: 100%;
+    border: 1px solid;
+    border-radius: 0 20px 20px 0;
+    transform: translateX(-120%);
+    transition: transform 0.6s ease-in-out;
+}
+.closebtn{
+    position: absolute;
+    left: 250px;
+    top: 0;
+    background: #ffffff;
+    border: 1px solid;
+}
+
+.scroller {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    padding: 20px;
+}
+
+.section7-scroller{
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    padding: 20px;
+}
+
+.belt {
+    display: flex;
+    gap: 20px;
+    transition: transform 0.5s ease-in-out;
+    width: max-content;
+}
+
+.review-belt {
+    display: flex;
+    gap: 20px;
+    transition: transform 0.5s ease-in-out;
+    width: max-content;
+}
+
+.section7-belt{
+    display: flex;
+    gap: 20px;
+    transition: transform 0.5s ease-in-out;
+    width: max-content;
+}
+
+.card {
+    flex: 0 0 300px;
+    max-width: 300px;
+    background: transparent;
+    overflow: hidden;
+}
+
+.review-card {
+    flex: 0 0 300px;
+    max-width: 300px;
+    overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+}
+
+.rating-heading {
+    font-family: Midnight-regular;
+    font-weight: 3.375rem;
+}
+
+.scroller-heading{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.scroller-heading h1{
+    font-family: Reckless;
+    font-size: 3.390rem;
+    text-align: center;
+}
+
+.section7-heading h1{
+    font-family: Reckless;
+    font-size: 3.390rem;
+}
+
+.section7-heading > span{
+    font-family: Midnight-regular;
+    font-size: 3.750rem;
+    transform: rotateZ(-5deg);
+    line-height: 99%;
+}
+
+.scroller-heading > span{
+    font-family: Midnight-regular;
+    font-size: 3.750rem;
+    transform: rotateZ(-5deg);
+    line-height: 99%;
+}
+
+.section3-heading{
+    display: flex;
+    flex-direction: column;
+}
+
+.section3-heading > span{
+    font-family: Midnight-regular;
+    font-size: 3.750rem;
+    transform: rotateZ(-5deg);
+    line-height: 99%;
+}
+
+.section-3 .section3-text{
+    font-family: 'Reckless';
+    font-size: 3.750rem;
+}
+
+#group1:checked ~ .belt { transform: translateX(0px); }
+#group2:checked ~ .belt { transform: translateX(-10%); }
+#group3:checked ~ .belt { transform: translateX(-21.5%); }
+#group4:checked ~ .belt { transform: translateX(-32.5%); }
+#group5:checked ~ .belt { transform: translateX(-44%); }
+#group6:checked ~ .belt { transform: translateX(-58%); }
+
+
+#section7-group1:checked ~ .section7-belt { transform: translateX(0px); }
+#section7-group2:checked ~ .section7-belt { transform: translateX(-10%); }
+#section7-group3:checked ~ .section7-belt { transform: translateX(-21.5%); }
+#section7-group4:checked ~ .section7-belt { transform: translateX(-32.5%); }
+#section7-group5:checked ~ .section7-belt { transform: translateX(-44%); }
+#section7-group6:checked ~ .section7-belt { transform: translateX(-58%); }
+/* #section7-group7:checked ~ .section7-belt { transform: translateX(-74%); }
+#section7-group8:checked ~ .section7-belt { transform: translateX(-86%); }
+#section7-group9:checked ~ .section7-belt { transform: translateX(-98%); }
+#section7-group10:checked ~ .section7-belt { transform: translateX(-100%); } */
+
+
+#review1:checked ~ .review-belt { transform: translateX(0px); }
+#review2:checked ~ .review-belt { transform: translateX(-22%); }
+
+.scroller-buttons {
+    position: absolute;
+    top: 50%;
+    width: 100%;
+    left: 0;
+    pointer-events: none;
+    transform: translateY(-50%);
+}
+
+.section7-buttons {
+    position: absolute;
+    top: 50%;
+    width: 100%;
+    left: 0;
+    pointer-events: none;
+    transform: translateY(-50%);
+}
+
+.review-buttons {
+    position: absolute;
+    top: 50%;
+    width: 100%;
+    left: 0;
+    pointer-events: none;
+    transform: translateY(-50%);
+}
+
+.control-set {
+    display: none;
+    width: 100%;
+    justify-content: space-between;
+}
+
+.footer-text p{
+    position: relative;
+    width: fit-content;
+}
+
+.footer-text > p::after{
+    content: "";
+    position: absolute;
+    border: 1px solid white;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    cursor: pointer;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s ease-in-out;
+}
+
+.footer-text p:hover::after{
+    transform: scaleX(1);
+}
+
+.scroll-btn {
+    pointer-events: auto;
+    background: #fff;
+    border: 1px solid #ccc;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    font-size: 20px;
+    position: absolute;
+    z-index: 10;
+}
+
+.scroll-btn:hover{
+    background-color: #2a2857;
+    color: white;
+    border: 1px solid black;
+}
+
+.prev-btn { left: 20px; }
+.next-btn { right: 20px; }
+
+
+#group1:checked ~ .scroller-buttons .cs-1 { display: flex; }
+#group2:checked ~ .scroller-buttons .cs-2 { display: flex; }
+#group3:checked ~ .scroller-buttons .cs-3 { display: flex; }
+#group4:checked ~ .scroller-buttons .cs-4 { display: flex; }
+#group5:checked ~ .scroller-buttons .cs-5 { display: flex; }
+#group6:checked ~ .scroller-buttons .cs-6 { display: flex; }
+#group7:checked ~ .scroller-buttons .cs-7 { display: flex; }
+
+
+#section7-group1:checked ~ .section7-buttons .sc-1 { display: flex; }
+#section7-group2:checked ~ .section7-buttons .sc-2 { display: flex; }
+#section7-group3:checked ~ .section7-buttons .sc-3 { display: flex; }
+#section7-group4:checked ~ .section7-buttons .sc-4 { display: flex; }
+#section7-group5:checked ~ .section7-buttons .sc-5 { display: flex; }
+#section7-group6:checked ~ .section7-buttons .sc-6 { display: flex; }
+#section7-group7:checked ~ .section7-buttons .sc-7 { display: flex; }
+#section7-group8:checked ~ .section7-buttons .sc-8 { display: flex; }
+#section7-group9:checked ~ .section7-buttons .sc-9 { display: flex; }
+#section7-group10:checked ~ .section7-buttons .sc-10 { display: flex; }
+
+
+#review1:checked ~ .review-buttons .rc-1{display: flex;}
+#review2:checked~ .review-buttons .rc-2{display: flex;}
+
+
+.card-heading{
+    font-family: 'Reckless';
+    font-size: 1.5rem;
+}
+
+.pills-text{
+    font-family: "Figtree";
+    font-size: 1.5rem;
+}
+
+.section-4{
+    margin-top: 2rem;
+    background: url('https://www.twoleavestea.com/cdn/shop/files/adam-vradenburg-_gu7E90QChU-unsplash_1_1.webp?v=1771592855&width=600%20600w,%20//www.twoleavestea.com/cdn/shop/files/adam-vradenburg-_gu7E90QChU-unsplash_1_1.webp?v=1771592855&width=900%20900w,%20//www.twoleavestea.com/cdn/shop/files/adam-vradenburg-_gu7E90QChU-unsplash_1_1.webp?v=1771592855&width=1200%201200w,%20//www.twoleavestea.com/cdn/shop/files/adam-vradenburg-_gu7E90QChU-unsplash_1_1.webp?v=1771592855&width=1600%201600w,%20//www.twoleavestea.com/cdn/shop/files/adam-vradenburg-_gu7E90QChU-unsplash_1_1.webp?v=1771592855&width=2000%202000w');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    translate: none;
+    rotate: none;
+    scale: none;
+    transform: translate3d(0px, -97.5979px, 0px);
+}
+
+.section7-top:hover img{
+    transform: scale(1.05);
+}
+.section7-top:hover .recipe{
+    transform: rotate(-5deg);
+}
+
+
+@media(max-width: 500px){
+    .first-hero{
+        background: url('https://www.twoleavestea.com/cdn/shop/files/matcha_mobile.png?v=1779455800&width=1278');
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+    }
+
+    .btn-left{
+        position: absolute;
+        left: 0;
+    }
+
+    .hero-text{
+        position: absolute;
+        bottom: 1.5rem;
+    }
+
+    .hero-text-1{
+        position: absolute;
+        bottom: 4.5rem;
+    }
+    .second-hero{
+        background: url('https://www.twoleavestea.com/cdn/shop/files/AlpineBerry_mobile.webp?v=1774284087&width=1278');
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+    }
+    #check:checked ~.ham{
+        transform: translateX(0%);
+    }
+
+    #check:checked~.checkbtn{
+        display: none;
+    }
+
+    #group1:checked ~ .belt { transform: translateX(0px); }
+    #group2:checked ~ .belt { transform: translateX(-10%); }
+    #group3:checked ~ .belt { transform: translateX(-21.5%); }
+    #group4:checked ~ .belt { transform: translateX(-32.5%); }
+    #group5:checked ~ .belt { transform: translateX(-44%); }
+    #group6:checked ~ .belt { transform: translateX(-55%); }
+    #group7:checked ~ .belt { transform: translateX(-66%); }
+    #group8:checked ~ .belt { transform: translateX(-77.5%); }
+    #group9:checked ~ .belt { transform: translateX(-88.5%); }
+
+    #group8:checked ~ .scroller-buttons .cs-8 { display: flex; }
+    #group9:checked ~ .scroller-buttons .cs-9 { display: flex; }
+
+    #section7-group1:checked ~ .section7-belt { transform: translateX(0px); }
+    #section7-group2:checked ~ .section7-belt { transform: translateX(-9.5%); }
+    #section7-group3:checked ~ .section7-belt { transform: translateX(-19.5%); }
+    #section7-group4:checked ~ .section7-belt { transform: translateX(-29.5%); }
+    #section7-group5:checked ~ .section7-belt { transform: translateX(-39.5%); }
+    #section7-group6:checked ~ .section7-belt { transform: translateX(-49.8%); }
+    #section7-group7:checked ~ .section7-belt { transform: translateX(-59.8%); }
+    #section7-group8:checked ~ .section7-belt { transform: translateX(-69.8%); }
+    #section7-group9:checked ~ .section7-belt { transform: translateX(-79.8%); }
+    #section7-group10:checked ~ .section7-belt { transform: translateX(-89.8%); }
+    
+
+    .scroller-buttons {
+        position: absolute;
+        top: 60%;
+        width: 100%;
+        left: 0;
+        pointer-events: none;
+        transform: translateY(-50%);
+    }
+
+    .section7-buttons {
+        position: absolute;
+        top: 70%;
+        width: 100%;
+        left: 0;
+        pointer-events: none;
+        transform: translateY(-50%);
+    }
+
+    #review1:checked ~ .review-buttons .rc-1{display: flex;}
+    #review2:checked~ .review-buttons .rc-2{display: flex;}
+    #review3:checked ~ .review-buttons .rc-3 { display: flex; }
+    #review4:checked ~ .review-buttons .rc-4 { display: flex; }
+
+    #review1:checked ~ .review-belt { transform: translateX(0px); }
+    #review2:checked ~ .review-belt { transform: translateX(-19%); }
+    #review3:checked ~ .review-belt {transform: translateX(-39%); }
+    #review4:checked ~ .review-belt {transform: translateX(-59%); }
+    #review5:checked ~ .review-belt {transform: translateX(-79%); }
+
+}

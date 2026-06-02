@@ -1,0 +1,1276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+    <title>Responsive Design</title>
+</head>
+
+<body>
+    <p class="shipping text-center bg-[#2a2857] text-white uppercase py-1">Free US
+        shipping for orders over $75</p>
+    <nav class="sticky -top-5 z-50 flex justify-center">
+        <div
+            class="flex justify-between w-[95%] items-center-safe border px-5 lg:px-10 py-2 bg-[#fffefa] rounded-xl mx-auto absolute top-5">
+            <div class="left-nav hidden lg:flex gap-10">
+                <p>Shop</p>
+                <p>Learn</p>
+                <p class="flex gap-2 items-center-safe">Reviews
+                    <svg width="24" height="23" viewBox="0 0 24 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M11.9812 0.5L15.2477 8.06787L23.457 8.83867L17.269 14.2882L19.0747 22.3304L11.9812 18.1314L4.88764 22.3304L6.68798 14.2882L0.5 8.83867L8.70931 8.06787L11.9812 0.5Z"
+                            fill="#FFB500" stroke="#201C1A" stroke-linecap="round" stroke-linejoin="round"></path>
+                        <path
+                            d="M14.3623 15.9253C14.0301 16.2301 13.25 16.7223 11.9679 16.7223C10.6858 16.7224 9.64455 15.8909 9.64453 15.4546"
+                            stroke="#201C1A" stroke-linecap="round" stroke-linejoin="round"></path>
+                        <path
+                            d="M9.75832 14.9543C9.75832 14.9543 9.7335 15.2344 9.55474 15.5289C9.37597 15.8235 9.20904 16.0181 9.20904 16.0181"
+                            stroke="#201C1A" stroke-linecap="round"></path>
+                        <path
+                            d="M7.38728 11.2923C7.38724 10.5121 8.15647 9.87959 9.10445 9.87954C10.0524 9.87949 10.8217 10.5119 10.8218 11.2921"
+                            stroke="#201C1A" stroke-linecap="round" stroke-linejoin="round"></path>
+                        <path
+                            d="M13.1138 11.292C13.1138 10.5118 13.883 9.87932 14.831 9.87927C15.779 9.87922 16.5483 10.5116 16.5483 11.2918"
+                            stroke="#201C1A" stroke-linecap="round" stroke-linejoin="round"></path>
+                        <ellipse cx="9.05864" cy="10.9366" rx="2.0737" ry="1.33229" fill="#201C1A"></ellipse>
+                        <ellipse cx="14.8765" cy="10.9363" rx="2.0737" ry="1.33229" fill="#201C1A"></ellipse>
+                        <path d="M10.6392 10.9088L13.1859 10.9087" stroke="#201C1A" stroke-linecap="round"
+                            stroke-linejoin="round"></path>
+                    </svg>
+                </p>
+            </div>
+            <div class="nav-mobile text-2xl">
+                <input type="checkbox" id="check">
+                <label for="check" class="checkbtn flex lg:hidden">
+                    <i class="ri-menu-4-line"></i>
+                </label>
+                <ul class="ham" id="hamburger">
+                    <li class="btn">
+                        <input type="checkbox" id="close">
+                        <label for="check" class="closebtn px-2 py-1 rounded-full">
+                            <i class="ri-close-large-line"></i>
+                        </label>
+                    </li>
+                    <li class="text-base my-4">Explore</li>
+                    <li class="text-lg my-2 hover:text-[#ffb700]">Shop All</li>
+                    <li class="text-lg my-2 hover:text-[#ffb700]">Whole Leaf Tea Sachets</li>
+                    <li class="text-lg my-2 hover:text-[#ffb700]">Pure Matcha</li>
+                    <li class="text-lg my-2 hover:text-[#ffb700]">Tea Lattes</li>
+                    <li class="text-lg my-2 hover:text-[#ffb700]">Iced Tea</li>
+                    <li class="text-lg my-2 hover:text-[#ffb700]">More</li>
+                    <li class="text-lg my-2 hover:text-[#ffb700]">Learn</li>
+                    <li class="text-lg my-2 hover:text-[#ffb700]">Tea Journal</li>
+                    <li class="text-lg my-2 hover:text-[#ffb700]">Cafe & Wholesale Partners</li>
+                    <li class="text-lg my-2 hover:text-[#ffb700]">Reviews</li>
+                    <li class="text-lg my-2 hover:text-[#ffb700]">Rewards</li>
+                    <li class="text-lg my-2 hover:text-[#ffb700]">Contact</li>
+                    <li class="text-lg my-2 hover:text-[#ffb700]">Frequently Asked Questions</li>
+                    <li class="text-lg my-2 hover:text-[#ffb700]">Wholesale Login</li>
+                    <div id="social" class="text-3xl text-center text-[#2a2857] my-4">
+                        <i class="ri-facebook-circle-fill border rounded-full p-2"></i>
+                        <i class="ri-instagram-fill border rounded-full p-2"></i>
+                        <i class="ri-linkedin-box-fill border rounded-full p-2"></i>
+                    </div>
+                </ul>
+            </div>
+            <img src="https://www.twoleavestea.com/cdn/shop/files/Twoleaves_logo.svg" alt="Logo">
+            <div class="right-nav flex items-center-safe gap-5 uppercase">
+                <p class="hidden lg:flex">My Account</p>
+                <p class="hidden lg:flex">cafe & wholesale partners</p>
+                <p class="hidden lg:flex">tea journal</p>
+                <span class="cart">
+                    <svg width="22" height="31" viewBox="0 0 22 31" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M21.5 10V24.5C21.5 27.5376 19.0376 30 16 30H6C2.96243 30 0.5 27.5376 0.5 24.5V10H21.5Z"
+                            stroke="#201C1A"></path>
+                        <path d="M5 9.5V6.5C5 3.18629 7.68629 0.5 11 0.5C14.3137 0.5 17 3.18629 17 6.5V9.5"
+                            stroke="#201C1A"></path>
+                    </svg>
+                </span>
+            </div>
+        </div>
+    </nav>
+    <main>
+        <section class="hero-carousel mx-auto">
+            <input type="radio" name="slider" id="slide1" checked>
+            <input type="radio" name="slider" id="slide2">
+            <div class="slides-container h-full">
+                <div class="first-hero relative flex justify-center">
+                    <label for="slide2"
+                        class="btn-right z-50 lg:z-0 text-xl max-h-fit absolute right-[2%] top-[46%] lg:top-[40%] lg:text-3xl bg-white cursor-pointer border px-1 lg:px-3 lg:py-2 rounded-full"><i
+                            class="ri-arrow-right-wide-line"></i></label>
+                    <div class="hero-text-1 text-center lg:text-left px-5">
+                        <h1 class="w-full lg:w-[40%] mb-[1rem] text-4xl lg:text-[3.125rem] capitalize">cere-memorial day
+                            sale</h1>
+                        <p class="lg:w-[55%]">
+                            Refresh your summer ritual with organic ceremonial matcha. Enjoy 20% off ceremonial matcha
+                            tins this Memorial Day weekend
+                        </p>
+                        <p class="lg:w-[55%]">Use code: <span class="font-semibold">CERE-MEMORIAL-DAY</span> at checkout
+                            and save!</p>
+                        <p class="lg:w-[55%]">
+                            Discount valid from Friday, May 22 through Monday, May 25
+                        </p>
+                        <button
+                            class="bg-[#2a2857] px-10 py-3 cursor-pointer rounded-full text-white w-full lg:max-w-fit">Shop
+                            Now</button>
+                    </div>
+                </div>
+                <div class="second-hero relative flex justify-center">
+                    <div class="hero-text text-center lg:text-left bottom-0 px-5 lg:px-0">
+                        <label for="slide1"
+                            class="btn-left max-h-fit text-xl lg:text-3xl bg-white cursor-pointer border px-1 lg:px-3 lg:py-2 rounded-full">
+                            <i class="ri-arrow-left-wide-line right-10"></i>
+                        </label>
+                        <h1 class="w-full my-2 lg:w-[40%] mb-[1rem] text-6xl lg:text-[3.125rem] text-white">A cup that
+                            fits the moment.</h1>
+                        <p class="lg:w-[55%] text-white">From compostable whole leaf tea sachets and iced tea to tea
+                            lattes and matcha, we've got
+                            something for eveyone.</p>
+                        <button
+                            class="bg-[#2a2857] px-10 py-3 cursor-pointer rounded-full text-white w-full lg:max-w-fit">Shop
+                            Now</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="scroller border-b-2">
+            <div class="scroller-heading">
+                <h1 class="lg:w-[58%] mx-auto my-15">A great cup starts with a careful pluck - the top two leaves and a
+                    bud.</h1>
+                <span class="uppercase bg-[#daaeea] my-20 max-w-fit px-1 border rounded-md my-0">best sellers</span>
+            </div>
+
+            <input type="radio" name="scroll-group" id="group1" checked style="display: none;">
+            <input type="radio" name="scroll-group" id="group2" style="display: none;">
+            <input type="radio" name="scroll-group" id="group3" style="display: none;">
+            <input type="radio" name="scroll-group" id="group4" style="display: none;">
+            <input type="radio" name="scroll-group" id="group5" style="display: none;">
+            <input type="radio" name="scroll-group" id="group6" style="display: none;">
+            <input type="radio" name="scroll-group" id="group7" style="display: none;">
+            <input type="radio" name="scroll-group" id="group8" style="display: none;">
+            <input type="radio" name="scroll-group" id="group9" style="display: none;">
+
+            <div class="belt">
+                <div class="card">
+                    <div class="top bg-[#c1ee91] border rounded-lg p-5">
+                        <div class="rating flex justify-between">
+                            <h3 class="rating-heading border bg-white px-1 rounded-sm">TEA SACHETS</h3>
+                            <span>★ 4.71 (84)</span>
+                        </div>
+                        <img src="https://www.twoleavestea.com/cdn/shop/files/organic_tropical_green_tea_sachet_featured.webp?v=1771579242&width=600"
+                            alt="Organic Tropical Green" loading="lazy" class="hover:scale-110 duration-300">
+                        <div class="flex justify-end">
+                            <div
+                                class="cart border bg-white px-1 rounded-sm max-w-fit px-4 font-semibold flex flex-col items-center-safe">
+                                <span>+</span>
+                                <p>Add</p>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="card-heading my-5">Organic Tropical Green Tea</h3>
+                    <span>From $ 11.95</span>
+                    <p class="mt-2 text-[#605d57]">Our Organic Tropical Green is a fruity and fun take on a classic
+                        green tea.</p>
+                </div>
+                <div class="card">
+                    <div class="top bg-[#ffd884] border rounded-lg p-5">
+                        <div class="rating flex justify-between">
+                            <h3 class="rating-heading border bg-white px-1 rounded-sm">GIFT & SAMPLERS</h3>
+                            <span>★ 5 (2)</span>
+                        </div>
+                        <img src="https://www.twoleavestea.com/cdn/shop/files/bundle-herbal-tea-trio-featured-image.webp?v=1772174356&width=600"
+                            alt="Three-in-one" loading="lazy" class="hover:scale-110 duration-300">
+                        <div class="flex justify-end">
+                            <div
+                                class="cart border bg-white px-1 rounded-sm max-w-fit px-4 font-semibold flex flex-col items-center-safe">
+                                <span>+</span>
+                                <p>Add</p>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="card-heading my-5">Herbal Tea Trio</h3>
+                    <span>$33.30</span>
+                    <p class="mt-2 text-[#605d57]">A trio of soothing herbal teas.</p>
+                </div>
+                <div class="card">
+                    <div class="top bg-[#b0e8c1] border rounded-lg p-5">
+                        <div class="rating flex justify-between">
+                            <h3 class="rating-heading border bg-white px-1 rounded-sm">NAKED SACHETS</h3>
+                            <span>★ 5 (11)</span>
+                        </div>
+                        <img src="https://www.twoleavestea.com/cdn/shop/files/peppermint_naked_featured.webp?v=1771580547&width=600"
+                            alt="Organic Peppermint" loading="lazy" class="hover:scale-110 duration-300">
+                        <div class="flex justify-end">
+                            <div
+                                class="cart border bg-white px-1 rounded-sm max-w-fit px-4 font-semibold flex flex-col items-center-safe">
+                                <span>+</span>
+                                <p>Add</p>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="card-heading my-5">Organic Peppermint - <br> 50 Naked Tea Sachets</h3>
+                    <span>#21.95</span>
+                    <p class="mt-2 text-[#605d57]">Our organic Peppermint tea is made from peppermint grown in
+                        Washington State.</p>
+                </div>
+                <div class="card">
+                    <div class="top bg-[#c1e4f8] border rounded-lg p-5 h-94">
+                        <div class="rating flex justify-between">
+                            <h3 class="rating-heading border bg-white px-1 rounded-sm">GIFT & SAMPLERS</h3>
+                            <span>★ 4.85 (41)</span>
+                        </div>
+                        <img src="https://www.twoleavestea.com/cdn/shop/files/Bamboo_Tea_Chest.webp?v=1772543139&width=600"
+                            alt="Gifts" loading="lazy"
+                            class="h-[260px] object-cover object-center hover:scale-110 duration-300">
+                        <div class="flex justify-end">
+                            <div
+                                class="cart border bg-white px-1 rounded-sm max-w-fit px-4 font-semibold flex flex-col items-center-safe">
+                                <span>+</span>
+                                <p>Add</p>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="card-heading my-5">Classic Bamboo Tea Chest</h3>
+                    <span>$ 42.95</span>
+                    <p class="mt-2 text-[#605d57]">This 6-slot bamboo box offers a sampling of eight sachets each of six
+                        of our best
+                        selling teas.</p>
+                </div>
+                <div class="card">
+                    <div class="top bg-[#c0e571] border rounded-lg p-5">
+                        <div class="rating flex justify-between">
+                            <h3 class="rating-heading border bg-white px-1 rounded-sm">LATTE MIX</h3>
+                            <span>★ 4.41 (22)</span>
+                        </div>
+                        <img src="https://www.twoleavestea.com/cdn/shop/files/Latte_Mix.webp?v=1771386671&width=600"
+                            alt="Latte" loading="lazy" class="hover:scale-110 duration-300">
+                        <div class="flex justify-end">
+                            <div
+                                class="cart border bg-white px-1 rounded-sm max-w-fit px-4 font-semibold flex flex-col items-center-safe">
+                                <span>+</span>
+                                <p>Add</p>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="card-heading my-5">Nice Matcha Tea Latte Mix</h3>
+                    <span>From $12.95</span>
+                    <p class="mt-2 text-[#605d57]">Our Nice Matcha is a lightly sweetened powdered mix meant for making
+                        tea lattes
+                        simple.</p>
+                </div>
+                <div class="card">
+                    <div class="top bg-[#ffcb96] border rounded-lg p-5">
+                        <div class="rating flex justify-between">
+                            <h3 class="rating-heading border bg-white px-1 rounded-sm">LATTE MIX</h3>
+                            <span>★ 4.24 (17)</span>
+                        </div>
+                        <img src="https://www.twoleavestea.com/cdn/shop/files/Latte_Mix_b400f40c-730f-4122-9058-cfc4e5bf8faf.webp?v=1771389945&width=600"
+                            alt="Latte Blend" loading="lazy" class="hover:scale-110 duration-300">
+                        <div class="flex justify-end">
+                            <div
+                                class="cart border bg-white px-1 rounded-sm max-w-fit px-4 font-semibold flex flex-col items-center-safe">
+                                <span>+</span>
+                                <p>Add</p>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="card-heading my-5">Nice Chai Tea Latte Mix</h3>
+                    <span>From $ 12.95</span>
+                    <p class="mt-2 text-[#605d57]">Our Nice Chai is not too sweet, not too spicy, powdered latte mix
+                        meant for
+                        making tea lattes simple.</p>
+                </div>
+                <div class="card">
+                    <div class="top bg-[#ffd1b8] border rounded-lg p-5">
+                        <div class="rating flex justify-between">
+                            <h3 class="rating-heading border bg-white px-1 rounded-sm">TEA SACHETS
+                            </h3>
+                            <span>★ 4.79 (108)</span>
+                        </div>
+                        <img src="https://www.twoleavestea.com/cdn/shop/files/organic_high_mountain_chai_tea_sachet_featured.webp?v=1771578289&width=600"
+                            alt="Mountain High Chai" loading="lazy" class="hover:scale-110 duration-300">
+                        <div class="flex justify-end">
+                            <div
+                                class="cart border bg-white px-1 rounded-sm max-w-fit px-4 font-semibold flex flex-col items-center-safe">
+                                <span>+</span>
+                                <p>Add</p>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="card-heading my-5">Organic Mountain High Chai Tea</h3>
+                    <span>From $11.95</span>
+                    <p class="mt-2 text-[#605d57]">An ode to our Rocky Mountain roots, our organic Mountain High Chai
+                        takes
+                        your tastebuds down a spice-filled ski slope.</p>
+                </div>
+                <div class="card">
+                    <div class="top bg-[#cce3ff] border rounded-lg p-5">
+                        <div class="rating flex justify-between">
+                            <h3 class="rating-heading border bg-white px-1 rounded-sm">NAKED
+                                SACHETS</h3>
+                            <span>★ 4.56 (41)</span>
+                        </div>
+                        <img src="https://www.twoleavestea.com/cdn/shop/files/Naked_Tea.webp?v=1771401766&width=600"
+                            alt="Organic Early Grey" loading="lazy" class="hover:scale-110 duration-300">
+                        <div class="flex justify-end">
+                            <div
+                                class="cart border bg-white px-1 rounded-sm max-w-fit px-4 font-semibold flex flex-col items-center-safe">
+                                <span>+</span>
+                                <p>Add</p>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="card-heading my-5">Organic Earl Grey- <br> 50 Naked Tea Sachets</h3>
+                    <span>$21.95</span>
+                    <p class="mt-2 text-[#605d57]">Earl Grey's distinctive aroma comes from bergamot - a citrus fruit
+                        about the size of an orange but yellow-green and slightly
+                        pear-shaped.</p>
+                </div>
+                <div class="card">
+                    <div class="top bg-[#aee0f9] border rounded-lg p-5">
+                        <div class="rating flex justify-between">
+                            <h3 class="rating-heading border bg-white px-1 rounded-sm">NAKED
+                                SACHETS</h3>
+                            <span>★ 5 (5)</span>
+                        </div>
+                        <img src="https://www.twoleavestea.com/cdn/shop/files/alpine_berry_naked_featured.webp?v=1771496640&width=240"
+                            alt="Alpine Berry" loading="lazy" class="hover:scale-110 duration-300">
+                        <div class="flex justify-end">
+                            <div
+                                class="cart border bg-white px-1 rounded-sm max-w-fit px-4 font-semibold flex flex-col items-center-safe">
+                                <span>+</span>
+                                <p>Add</p>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="card-heading my-5">Alpine Berry- <br> 15 Naked Tea Sachets</h3>
+                    <span>From $ 8.95</span>
+                    <p class="mt-2 text-[#605d57]">Our Signature herbal blend, Alpine Berry is a caffeine-free,
+                        naturally sweet and tart tea.</p>
+                </div>
+            </div>
+
+            <div class="scroller-buttons">
+                <div class="control-set cs-1">
+                    <label for="group2" class="scroll-btn next-btn">&#10095;</label>
+                </div>
+                <div class="control-set cs-2">
+                    <label for="group1" class="scroll-btn prev-btn">&#10094;</label>
+                    <label for="group3" class="scroll-btn next-btn">&#10095;</label>
+                </div>
+                <div class="control-set cs-3">
+                    <label for="group2" class="scroll-btn prev-btn">&#10094;</label>
+                    <label for="group4" class="scroll-btn next-btn">&#10095;</label>
+                </div>
+                <div class="control-set cs-4">
+                    <label for="group3" class="scroll-btn prev-btn">&#10094;</label>
+                    <label for="group5" class="scroll-btn next-btn">&#10095;</label>
+                </div>
+                <div class="control-set cs-5">
+                    <label for="group4" class="scroll-btn prev-btn">&#10094;</label>
+                    <label for="group6" class="scroll-btn next-btn">&#10095;</label>
+                </div>
+                <div class="control-set cs-6">
+                    <label for="group5" class="scroll-btn prev-btn">&#10094;</label>
+                    <label for="group7" class="scroll-btn next-btn">&#10095;</label>
+                </div>
+                <div class="control-set cs-7">
+                    <label for="group6" class="scroll-btn prev-btn">&#10094;</label>
+                    <label for="group8" class="scroll-btn next-btn">&#10095;</label>
+                </div>
+                <div class="control-set cs-8">
+                    <label for="group7" class="scroll-btn prev-btn">&#10094;</label>
+                    <label for="group9" class="scroll-btn next-btn">&#10095;</label>
+                </div>
+                <div class="control-set cs-9">
+                    <label for="group8" class="scroll-btn prev-btn">&#10094;</label>
+                </div>
+            </div>
+            <div class="flex justify-center py-20">
+                <button
+                    class="border px-10 py-3 bg-[#2a2857] text-white font-semibold cursor-pointer active:scale-95 rounded-full hover:bg-white hover:text-black">Explore
+                    All Teas</button>
+            </div>
+        </div>
+
+        <div class="section-3 py-35 mx-5 flex flex-col flex-start lg:px-20">
+            <div class="section3-heading">
+                <span class="uppercase bg-[#ff7f31] my-10 max-w-fit px-1 border rounded-md">discover</span>
+            </div>
+            <p class="section3-text lg:w-3/4">
+                Let’s find a cup that fits the moment. What are you searching for?
+            </p>
+            <input type="text" placeholder="chai tea" class="px-10 py-5 border lg:w-2/5 my-5 text-2xl rounded-2xl">
+
+            <p class="uppercase mt-15 text-sm">Or explore by vibe...</p>
+            <div class="pills flex flex-wrap space-y-2 space-x-2 items-center my-5">
+                <p class="pills-text capitalize bg-[#daeaff] border px-5 py-2 rounded-2xl hover:bg-[#A2C9FC]">a sweet
+                    treat</p>
+                <p class="pills-text capitalize bg-[#daeaff] border px-5 py-2 rounded-2xl">evening unwind</p>
+                <p class="pills-text capitalize bg-[#daeaff] border px-5 py-2 rounded-2xl">focused & clear</p>
+                <p class="pills-text capitalize bg-[#daeaff] border px-5 py-2 rounded-2xl">caffeine!</p>
+                <p class="pills-text capitalize bg-[#daeaff] border px-5 py-2 rounded-2xl">caffeine-free</p>
+                <p class="pills-text capitalize bg-[#daeaff] border px-5 py-2 rounded-2xl">ceremony-worthy</p>
+                <p class="pills-text capitalize bg-[#daeaff] border px-5 py-2 rounded-2xl">whole leaf</p>
+                <p class="pills-text capitalize bg-[#daeaff] border px-5 py-2 rounded-2xl">over ice</p>
+                <p class="pills-text capitalize bg-[#daeaff] border px-5 py-2 rounded-2xl">lattes</p>
+                <p class="pills-text capitalize bg-[#daeaff] border px-5 py-2 rounded-2xl">black tea</p>
+                <p class="pills-text capitalize bg-[#daeaff] border px-5 py-2 rounded-2xl">green tea</p>
+                <p class="pills-text capitalize bg-[#daeaff] border px-5 py-2 rounded-2xl">herbal tea</p>
+                <p class="pills-text capitalize bg-[#daeaff] border px-5 py-2 rounded-2xl">organic</p>
+                <p class="pills-text capitalize bg-[#daeaff] border px-5 py-2 rounded-2xl">barista favorite</p>
+                <p class="pills-text capitalize bg-[#daeaff] border px-5 py-2 rounded-2xl">calm & cozy</p>
+                <p class="pills-text capitalize bg-[#daeaff] border px-5 py-2 rounded-2xl">fruit forward</p>
+            </div>
+        </div>
+
+        <div class="section-4 my-15 flex flex-col justify-between items-center">
+            <div class="first flex justify-end w-[80%] relative -top-10">
+                <img src="https://www.twoleavestea.com/cdn/shop/files/From_farm_to_kettle_c340e18e-6549-4712-b2b1-b64a827e6338.svg?v=1773116502&width=280"
+                    alt="flying kettle" class="h-32">
+            </div>
+            <div class="second flex flex-col items-center-safe my-10">
+                <div class="section3-heading">
+                    <span class="uppercase bg-[#a2c9fc] my-10 max-w-fit px-1 border rounded-md">our origins</span>
+                </div>
+                <h1
+                    class="font-['Midnight-regular'] uppercase text-[7rem]/25 lg:text-[11.250rem]/40 text-white text-wrap lg:w-[50%] text-center">
+                    born in colorado</h1>
+            </div>
+            <div class="three my-50">
+                <p class="font-['Reckless'] text-[3.750rem]/15 text-center text-white">
+                    Our founder, Richard, started Two Leaves and a Bud in pursuit of a truly great cup. Two decades
+                    later, that same care and curiosity guide everything we make.
+                </p>
+            </div>
+            <div class="four lg:w-[60%] my-20">
+                <div class="qct flex flex-wrap items-center-safe justify-center gap-10 lg:gap-25">
+                    <div class="quality flex flex-col items-center-safe gap-2 w-35 text-center">
+                        <img src="https://www.twoleavestea.com/cdn/shop/files/Quality_without_pretense.svg?v=1773116402&width=146"
+                            alt="quality" class="h-28">
+                        <p
+                            class="text-white font-['RobotoMono-regular'] uppercase font-semibold text-[0.875rem] text-wrap">
+                            quality, without pretense</p>
+                    </div>
+                    <div class="care flex flex-col items-center-safe gap-2 w-40 text-center">
+                        <img src="https://www.twoleavestea.com/cdn/shop/files/care_for_ppl_1.svg?v=1773116330&width=144"
+                            alt="care" class="h-28">
+                        <p
+                            class="text-white font-['RobotoMono-regular'] uppercase font-semibold text-[0.875rem] text-wrap">
+                            care for people & planet</p>
+                    </div>
+                    <div class="transparent flex flex-col items-center-safe gap-2 w-35 text-center">
+                        <img src="https://www.twoleavestea.com/cdn/shop/files/transparent_sourcing.svg?v=1773116421&width=122"
+                            alt="transparent" class="h-28">
+                        <p
+                            class="text-white font-['RobotoMono-regular'] uppercase font-semibold text-[0.875rem] text-wrap">
+                            transparent sourcing</p>
+                    </div>
+                </div>
+            </div>
+            <button
+                class="bg-white px-15 py-5 rounded-full border font-['Figtree'] text-[1.125rem] capitalize my-20 hover:bg-[#2a2857] hover:text-white border-black duration-300 cursor-pointer">our
+                story</button>
+        </div>
+
+        <div class="section-5 px-5 lg:px-20">
+            <div class="section3-heading">
+                <span class="uppercase bg-[#73bc25] my-5 max-w-fit px-1 border rounded-md">reviews</span>
+            </div>
+            <p class="font-['Reckless'] text-[3.750rem]/15 w-[70%]">
+                Loved by tea people everywhere. Here’s what they’re saying.
+            </p>
+        </div>
+        <div class="review-container px-5 relative overflow-hidden w-full">
+            <input type="radio" name="review-group" id="review1" checked style="display: none;">
+            <input type="radio" name="review-group" id="review2">
+            <input type="radio" name="review-group" id="review3">
+            <input type="radio" name="review-group" id="review4">
+            <input type="radio" name="review-group" id="review5">
+
+            <div class="review-belt my-15">
+                <div class="review-card bg-[#f5af8a] h-110 border flex flex-col justify-between px-3 py-2 rounded-2xl">
+                    <div class="review-text h-3/4 flex flex-col justify-center items-center-safe">
+                        <p class="font-['Reckless'] text-[2rem]/8 text-center mb-5">
+                            “The right amount of spice.”
+                        </p>
+                        <span class="font-['figtree'] text-[0.875rem]">
+                            Angelina R.
+                        </span>
+                    </div>
+                    <div class="review-bottom flex border rounded-2xl bg-[#ea6d44]">
+                        <img src="https://www.twoleavestea.com/cdn/shop/files/Organic-Mtn-High-Chai-R15-angle_square_KO_1_2.png?v=1770086173&width=144"
+                            alt="Mountain chai" loading="lazy" class="h-18">
+                        <div class="shop border-l px-2 py-1 flex gap-5 items-center-safe">
+                            <p class="text-[0.875rem]/4 uppercase font-['RobotoMono-regular'] text-white font-semibold">
+                                Organic Mountain High Chai</p>
+                            <button
+                                class="px-4 py-3 border rounded-full font-['Figtree'] text-[1.125rem] bg-white">Shop</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card bg-[#abdf74] border flex flex-col justify-between px-3 py-2 rounded-2xl">
+                    <div class="review-text h-3/4 flex flex-col justify-center items-center-safe">
+                        <p class="font-['Reckless'] text-[1.5rem]/8 text-center mb-5">
+                            “This drink is incredibly refreshing, especially when served over ice. It’s light, crisp,
+                            and instantly cooling, making it perfect for a quick refresh any time of day. ”
+
+                        </p>
+                        <span class="font-['figtree'] text-[0.875rem]">
+                            Jacob K.
+                        </span>
+                    </div>
+                    <div class="review-bottom flex border rounded-2xl bg-[#73bc25]">
+                        <img src="https://www.twoleavestea.com/cdn/shop/files/Organic-Mtn-High-Chai-R15-angle_square_KO_1.png?v=1770085601&width=144"
+                            alt="chai" loading="lazy" class="h-18">
+                        <div class="shop border-l px-2 py-1 flex gap-5 items-center-safe">
+                            <p class="text-[0.875rem]/4 uppercase font-['RobotoMono-regular'] text-white font-semibold">
+                                Organic Matcha Mint</p>
+                            <button
+                                class="px-4 py-3 border rounded-full font-['Figtree'] text-[1.125rem] bg-white">Shop</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card bg-[#ffd265] border flex flex-col justify-between px-3 py-2 rounded-2xl">
+                    <div class="review-text h-3/4 flex flex-col justify-center items-center-safe">
+                        <p class="font-['Reckless'] text-[1.5rem]/8 text-center mb-5">
+
+                            “One sip and you can feel the difference—clean energy, rich flavor, and all the good stuff
+                            your body loves. Literally liquid GOLD.”
+
+                        </p>
+                        <span class="font-['figtree'] text-[0.875rem]">
+                            Harrison G.
+                        </span>
+                    </div>
+                    <div class="review-bottom flex border rounded-2xl bg-[#ffb500]">
+                        <img src="https://www.twoleavestea.com/cdn/shop/files/Organic-Mtn-High-Chai-R15-angle_square_KO_1_1.png?v=1770085950&width=144"
+                            alt="chai" loading="lazy" class="h-18">
+                        <div class="shop border-l px-2 py-1 flex gap-5 items-center-safe">
+                            <p class="text-[0.875rem]/4 uppercase font-['RobotoMono-regular'] text-white font-semibold">
+                                Two Roots Golden Latte Mix</p>
+                            <button
+                                class="px-4 py-3 border rounded-full font-['Figtree'] text-[1.125rem] bg-white">Shop</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card bg-[#ade674] border flex flex-col justify-between px-3 py-2 rounded-2xl">
+                    <div class="review-text h-3/4 flex flex-col justify-center items-center-safe">
+                        <p class="font-['Reckless'] text-[2rem]/8 text-center mb-5">
+
+                            “Soo tasty and energizing.”
+
+                        </p>
+                        <span class="font-['figtree'] text-[0.875rem]">
+                            Gracie M.
+                        </span>
+                    </div>
+                    <div class="review-bottom flex border rounded-2xl bg-[#8bc045]">
+                        <img src="https://www.twoleavestea.com/cdn/shop/files/Organic-Mtn-High-Chai-R15-angle_square_KO_1_3.png?v=1770086264&width=144"
+                            alt="chai" loading="lazy" class="h-18">
+                        <div class="shop border-l px-2 py-1 flex gap-5 items-center-safe">
+                            <p class="text-[0.875rem]/4 uppercase font-['RobotoMono-regular'] text-white font-semibold">
+                                Organic Tropical Green Tea</p>
+                            <button
+                                class="px-4 py-3 border rounded-full font-['Figtree'] text-[1.125rem] bg-white">Shop</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card bg-[#d9c2e1] border flex flex-col justify-between px-3 py-2 rounded-2xl">
+                    <div class="review-text h-3/4 flex flex-col justify-center items-center-safe">
+                        <p class="font-['Reckless'] text-[2rem]/8 text-center mb-5">
+                            “The perfect start to my day.”
+                        </p>
+                        <span class="font-['figtree'] text-[0.875rem]">
+                            Jorge F.
+                        </span>
+                    </div>
+                    <div class="review-bottom flex border rounded-2xl bg-[#c790db]">
+                        <img src="https://www.twoleavestea.com/cdn/shop/files/Organic-Mtn-High-Chai-R15-angle_square_KO_1_4.png?v=1770086316&width=144"
+                            alt="chai" loading="lazy" class="h-18">
+                        <div class="shop border-l px-2 py-1 flex gap-5 items-center-safe">
+                            <p class="text-[0.875rem]/4 uppercase font-['RobotoMono-regular'] text-white font-semibold">
+                                jasmine petal
+                            </p>
+                            <button
+                                class="px-4 py-3 border rounded-full font-['Figtree'] text-[1.125rem] bg-white">Shop</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-buttons">
+                <div class="control-set rc-1">
+                    <label for="review2" class="scroll-btn next-btn">&#10095;</label>
+                </div>
+                <div class="control-set rc-2">
+                    <label for="review1" class="scroll-btn prev-btn">&#10094;</label>
+                    <label for="review3" class="scroll-btn next-btn">&#10095;</label>
+                </div>
+                <div class="control-set rc-3">
+                    <label for="review2" class="scroll-btn prev-btn">&#10094;</label>
+                    <label for="review4" class="scroll-btn next-btn">&#10095;</label>
+                </div>
+                <div class="control-set rc-4">
+                    <label for="review3" class="scroll-btn prev-btn">&#10094;</label>
+                    <label for="review5" class="scroll-btn next-btn">&#10095;</label>
+                </div>
+            </div>
+        </div>
+
+        <div class="section6 bg-[#2a2857]">
+            <div class="lg:grid lg:grid-cols-2">
+                <div
+                    class="bg-[url(https://www.twoleavestea.com/cdn/shop/files/Our_Cafe_Wholesale_Partners.webp?v=1773753185&width=1575.0%201260w,//www.twoleavestea.com/cdn/shop/files/Our_Cafe_Wholesale_Partners.webp?v=1773753185&width=1800.0%201440w,//www.twoleavestea.com/cdn/shop/files/Our_Cafe_Wholesale_Partners.webp?v=1773753185&width=2250.0%201800w,//www.twoleavestea.com/cdn/shop/files/Our_Cafe_Wholesale_Partners.webp?v=1773753185&width=2700.0%202160w,//www.twoleavestea.com/cdn/shop/files/Our_Cafe_Wholesale_Partners.webp?v=1773753185&width=3150.0%202520w,//www.twoleavestea.com/cdn/shop/files/Our_Cafe_Wholesale_Partners.webp?v=1773753185&width=3600.0%202880w,)] bg-center bg-cover bg-no-repeat h-96 lg:h-full">
+
+                </div>
+                <div class="p-5 lg:p-20 my-10 flex flex-col items-center-safe lg:items-start">
+                    <h1
+                        class="font-['Reckless'] text-5xl text-center lg:text-left lg:text-[5.250rem]/25 mb-5 text-white lg:my-15">
+                        Our Cafe & Wholesale Partners
+                    </h1>
+                    <button
+                        class="bg-white px-12 cursor-pointer hover:bg-[#2a2857] hover:text-white hover:border border-black py-3 rounded-full">Learn
+                        More</button>
+                </div>
+                <div class="bg-[#9f6429] lg:col-span-2">
+                    <div class="flex justify-end relative -top-10 lg:-top-20 px-10 lg:px-35">
+                        <img src="https://www.twoleavestea.com/cdn/shop/files/designed_for_ease.svg?v=1773116538&width=300.0"
+                            alt="mug" class="h-30 lg:h-50">
+                    </div>
+                    <div class="text-center lg:mb-20">
+                        <p class="font-['Midnight-regular'] text-wrap text-5xl lg:text-[5rem] uppercase text-white">
+                            Barista Blends for Every
+                            Mood</p>
+                        <span class="font-['RobotoMono-regular'] text-[0.875rem] uppercase text-white">(No training
+                            required)</span>
+                    </div>
+                    <div class="relative w-auto lg:w-full lg:max-w-6xl mx-auto lg:mt-20 px-4">
+
+                        <input type="radio" name="slider" id="slip1" checked class="hidden">
+                        <input type="radio" name="slider" id="slip2" class="hidden">
+                        <input type="radio" name="slider" id="slip3" class="hidden">
+                        <input type="radio" name="slider" id="slip4" class="hidden">
+                        <input type="radio" name="slider" id="slip5" class="hidden">
+
+                        <div class="w-full overflow-x-clip overflow-y-visible my-15">
+
+                            <div class="slides-container2 flex w-[500%] transition-transform duration-500 ease-in-out">
+
+                                <div
+                                    class="w-1/5 h-full bg-[#ffcb96] relative flex items-center justify-between px-10 lg:px-20 rounded-2xl border">
+                                    <div class="lg:flex justify-between items-center-safe my-10">
+                                        <img src="https://www.twoleavestea.com/cdn/shop/files/Nice_Chai.webp?v=1773826534&width=720"
+                                            alt="Nice Chai"
+                                            class="h-[300px] lg:h-[480px] w-full object-cover object-right relative lg:right-40 lg:bottom-25">
+                                        <div class="text-center lg:text-left lg:relative lg:right-30 lg:w-[1100px]">
+                                            <div class="section3-heading flex items-center-safe lg:items-start">
+                                                <span
+                                                    class="uppercase bg-[#f09f54] my-2 max-w-fit px-1 border rounded-md">nice</span>
+                                            </div>
+                                            <h1 class="text-[3.732rem]/15 font-['Reckless'] mt-2 text-stone-800">
+                                                Chai <br /> Latte Mix
+                                            </h1>
+                                            <p class="font-['Figtree'] text-[1.125rem] my-2">
+                                                Our Nice Chai is a not too sweet, not too spicy,<br /> powdered latte
+                                                mix meant for making tea lattes simple.
+                                            </p>
+                                            <button
+                                                class="mt-4 bg-white text-stone-800 font-medium px-6 py-2 rounded-full border shadow-md hover:bg-[#2a2857] hover:text-white cursor-pointer transition-all">Shop
+                                                Now</button>
+                                        </div>
+                                    </div>
+                                    <label for="slip5"
+                                        class="absolute left-4 top-1/2 -translate-y-1/2 w-10 h-10 bg-white/80 hover:bg-white rounded-full flex items-center justify-center cursor-pointer shadow-md z-20">❮</label>
+                                    <label for="slip2"
+                                        class="absolute right-4 top-1/2 -translate-y-1/2 w-10 h-10 bg-white/80 hover:bg-white rounded-full flex items-center justify-center cursor-pointer shadow-md z-20">❯</label>
+                                </div>
+
+                                <div
+                                    class="w-1/5 h-full bg-[#c0e571] relative flex items-center justify-between px-10 lg:px-20 rounded-2xl border">
+                                    <div class="lg:flex justify-between items-center-safe my-10">
+                                        <img src="https://www.twoleavestea.com/cdn/shop/files/Nice_Matcha.webp?v=1773826579&width=720"
+                                            alt="Nice Matcha"
+                                            class="h-[300px] lg:h-[480px] w-full object-cover object-right relative lg:right-40 lg:bottom-25">
+                                        <div class="text-center lg:text-left lg:relative lg:right-30 lg:w-[1100px]">
+                                            <div class="section3-heading flex items-center-safe lg:items-start">
+                                                <span
+                                                    class="uppercase bg-[#8bc045] my-2 max-w-fit px-1 border rounded-md">nice</span>
+                                            </div>
+                                            <h1 class="text-[3.732rem]/15 font-['Reckless'] mt-2 text-stone-800">
+                                                Matcha<br>Latte Mix
+                                            </h1>
+                                            <p class="font-['Figtree'] text-[1.125rem] my-2">
+                                                A mix of finely ground green tea and just enough sweetness to blend into
+                                                delicious matcha lattes or smoothies.
+                                            </p>
+                                            <button
+                                                class="mt-4 bg-white text-stone-800 font-medium px-6 py-2 rounded-full border shadow-md hover:bg-[#2a2857] hover:text-white cursor-pointer transition-all">Shop
+                                                Now</button>
+                                        </div>
+                                    </div>
+                                    <label for="slip1"
+                                        class="absolute left-4 top-1/2 -translate-y-1/2 w-10 h-10 bg-white/80 hover:bg-white rounded-full flex items-center justify-center cursor-pointer shadow-md z-20">❮</label>
+                                    <label for="slip3"
+                                        class="absolute right-4 top-1/2 -translate-y-1/2 w-10 h-10 bg-white/80 hover:bg-white rounded-full flex items-center justify-center cursor-pointer shadow-md z-20">❯</label>
+                                </div>
+
+                                <div
+                                    class="w-1/5 h-full bg-[#ffd265] relative flex items-center justify-between px-10 lg:px-20 rounded-2xl border">
+                                    <div class="lg:flex justify-between items-center-safe my-10">
+                                        <img src="https://www.twoleavestea.com/cdn/shop/files/Two_Roots.webp?v=1773826580&width=720"
+                                            alt="Two Roots"
+                                            class="h-[300px] lg:h-[480px] w-full object-cover object-right relative lg:right-40 lg:bottom-25">
+                                        <div class="text-center lg:text-left lg:relative lg:right-30 lg:w-[1100px]">
+                                            <div class="section3-heading flex items-center-safe lg:items-start">
+                                                <span
+                                                    class="uppercase bg-[#ffb500] my-2 max-w-fit px-1 border rounded-md">two
+                                                    roots</span>
+                                            </div>
+                                            <h1 class="text-[3.732rem]/15 font-['Reckless'] mt-2 text-stone-800">
+                                                Latte<br>Mix
+                                            </h1>
+                                            <p class="font-['Figtree'] text-[1.125rem] my-2">
+                                                Naturally caffeine-free blend of spice and <br /> sweetness for making
+                                                golden lattes simple. Only <br /> 6 grams of sugar per serving makes
+                                                this spicy and <br /> sweet treat totally satisfying.
+                                            </p>
+                                            <button
+                                                class="mt-4 bg-white text-stone-800 font-medium px-6 py-2 rounded-full border shadow-md hover:bg-[#2a2857] hover:text-white cursor-pointer transition-all">Shop
+                                                Now</button>
+                                        </div>
+                                    </div>
+                                    <label for="slip2"
+                                        class="absolute left-4 top-1/2 -translate-y-1/2 w-10 h-10 bg-white/80 hover:bg-white rounded-full flex items-center justify-center cursor-pointer shadow-md z-20">❮</label>
+                                    <label for="slip4"
+                                        class="absolute right-4 top-1/2 -translate-y-1/2 w-10 h-10 bg-white/80 hover:bg-white rounded-full flex items-center justify-center cursor-pointer shadow-md z-20">❯</label>
+                                </div>
+
+                                <div
+                                    class="w-1/5 h-full bg-[#ffdab3] relative flex items-center justify-between px-10 lg:px-20 rounded-2xl border">
+                                    <div class="lg:flex justify-between items-center-safe my-10">
+                                        <img src="https://www.twoleavestea.com/cdn/shop/files/Barista_Chai.webp?v=1773826579&width=720"
+                                            alt="Brista Chai"
+                                            class="h-[300px] lg:h-[480px] w-full object-cover object-right relative lg:right-40 lg:bottom-25">
+                                        <div class="text-center lg:text-left lg:relative lg:right-30 lg:w-[1100px]">
+                                            <div class="section3-heading flex items-center-safe lg:items-start">
+                                                <span
+                                                    class="uppercase bg-[#e8aa63] my-2 max-w-fit px-1 border rounded-md">barista</span>
+                                            </div>
+                                            <h1 class="text-[3.732rem]/15 font-['Reckless'] mt-2 text-stone-800">
+                                                Chai<br>Latte Mix
+                                            </h1>
+                                            <p class="font-['Figtree'] text-[1.125rem] my-2">
+                                                Real spices blend with cane sugar and indian and <br /> African black
+                                                teas to make for an indulgent and <br />spicy sipping experience.
+                                            </p>
+                                            <button
+                                                class="mt-4 bg-white text-stone-800 font-medium px-6 py-2 rounded-full border shadow-md hover:bg-[#2a2857] hover:text-white cursor-pointer transition-all">Shop
+                                                Now</button>
+                                        </div>
+                                    </div>
+                                    <label for="slip3"
+                                        class="absolute left-4 top-1/2 -translate-y-1/2 w-10 h-10 bg-white/80 hover:bg-white rounded-full flex items-center justify-center cursor-pointer shadow-md z-20">❮</label>
+                                    <label for="slip5"
+                                        class="absolute right-4 top-1/2 -translate-y-1/2 w-10 h-10 bg-white/80 hover:bg-white rounded-full flex items-center justify-center cursor-pointer shadow-md z-20">❯</label>
+                                </div>
+
+                                <div
+                                    class="w-1/5 h-full bg-[#abed78] relative flex items-center justify-between px-10 lg:px-20 rounded-2xl border">
+                                    <div class="lg:flex justify-between items-center-safe my-10">
+                                        <img src="https://www.twoleavestea.com/cdn/shop/files/Barista_Matcha_new_pack.webp?v=1773888021&width=720"
+                                            alt="Barista Matcha"
+                                            class="h-[300px] lg:h-[480px] w-full object-cover object-right relative lg:right-40 lg:bottom-25">
+                                        <div class="text-center lg:text-left lg:relative lg:right-30 lg:w-[1100px]">
+                                            <div class="section3-heading flex items-center-safe lg:items-start">
+                                                <span
+                                                    class="uppercase bg-[#6ac337] my-2 max-w-fit px-1 border rounded-md">barista</span>
+                                            </div>
+                                            <h1 class="text-[3.732rem]/15 font-['Reckless'] mt-2 text-stone-800">
+                                                Matcha<br>Latte Mix
+                                            </h1>
+                                            <p class="font-['Figtree'] text-[1.125rem] my-2">
+                                                Our Barista Matcha will satisfy those who will like<br />to enjoy a
+                                                sweet treat. Pure Japanese matcha<br /> blends with cane sugar to make
+                                                for rich and<br /> satisfying sipping experience.
+                                            </p>
+                                            <button
+                                                class="mt-4 bg-white text-stone-800 font-medium px-6 py-2 rounded-full border shadow-md hover:bg-[#2a2857] hover:text-white cursor-pointer transition-all">Shop
+                                                Now</button>
+                                        </div>
+                                    </div>
+                                    <label for="slip4"
+                                        class="absolute left-4 top-1/2 -translate-y-1/2 w-10 h-10 bg-white/80 hover:bg-white rounded-full flex items-center justify-center cursor-pointer shadow-md z-20">❮</label>
+                                    <label for="slip1"
+                                        class="absolute right-4 top-1/2 -translate-y-1/2 w-10 h-10 bg-white/80 hover:bg-white rounded-full flex items-center justify-center cursor-pointer shadow-md z-20">❯</label>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section7-scroller">
+            <div class="section7-heading w-[70%] lg:ml-30 my-15">
+                <span class="uppercase bg-[#ffb500] max-w-fit px-1 border rounded-md my-5">journal</span>
+                <h1 class="mx-auto font-['Reckless'] text-lg/15 my-5">A community steeped in curiosity. Explore recipes, culture, and everyday tea wisdom.
+                </h1>
+            </div>
+
+            <input type="radio" name="section7-group" id="section7-group1" checked style="display: none;">
+            <input type="radio" name="section7-group" id="section7-group2" style="display: none;">
+            <input type="radio" name="section7-group" id="section7-group3" style="display: none;">
+            <input type="radio" name="section7-group" id="section7-group4" style="display: none;">
+            <input type="radio" name="section7-group" id="section7-group5" style="display: none;">
+            <input type="radio" name="section7-group" id="section7-group6" style="display: none;">
+            <input type="radio" name="section7-group" id="section7-group7" style="display: none;">
+            <input type="radio" name="section7-group" id="section7-group8" style="display: none;">
+            <input type="radio" name="section7-group" id="section7-group9" style="display: none;">
+            <input type="radio" name="section7-group" id="section7-group10" style="display: none;">
+            <input type="radio" name="section7-group" id="section7-group11" style="display: none;">
+
+            <div class="section7-belt">
+                <div class="section7-top w-78 border bg-[#c0dbff] rounded-2xl overflow-hidden">
+                    <div class="h-78 bg-[#2a2857] relative flex justify-center overflow-hidden border-b">
+                        <div
+                            class="recipe absolute z-50 left-0 m-2 p-2 border rounded-lg font-['Midnight-regular'] text-[1.375rem]/3 bg-white uppercase transition-transform duration-300">
+                            <p>recipe</p>
+                        </div>
+                        <img src="https://www.twoleavestea.com/cdn/shop/articles/enjoy_9b280eb3-acdd-47d2-ba91-0d2f259d3d66.svg?v=1774545568&width=600"
+                            alt="LONDON EARL GREY LATTE" class="h-78 transition-transform duration-300">
+                    </div>
+                    <div class="section7-bottom px-4 py-7 font-['RobotoMono-regular'] text-[1rem] uppercase">
+                        <p>london for earl grey latte</p>
+                    </div>
+                </div>
+
+                <div class="section7-top w-78 border bg-[#c0dbff] rounded-2xl overflow-hidden">
+                    <div class="h-78 relative flex justify-center border-b overflow-hidden">
+                        <div
+                            class="recipe absolute z-50 left-0 m-2 p-2 border rounded-lg font-['Midnight-regular'] text-[1.375rem]/3 bg-white uppercase transition-transform duration-300">
+                            <p>caffeine</p>
+                        </div>
+                        <img src="https://www.twoleavestea.com/cdn/shop/articles/Two_Leaves_May_25_Shoot-36_16x9_6008ffcb-7380-43d9-b1f6-b1f542f934b0.jpg?v=1773683613&width=600"
+                            alt="NICE MATTCHA" class=" object-cover transition-transform duration-300">
+                    </div>
+                    <div
+                        class="section7-bottom px-2 [word-spacing:-.3rem] py-7 font-['RobotoMono-regular'] text-[1rem] uppercase">
+                        <p>nice mattcha drinks to delight!</p>
+                    </div>
+                </div>
+
+                <div class="section7-top w-78 border bg-[#c0dbff] rounded-2xl overflow-hidden">
+                    <div class="h-78 bg-[#2a2857] relative flex justify-center border-b overflow-hidden">
+                        <div
+                            class="recipe absolute z-50 left-0 m-2 p-2 border rounded-lg font-['Midnight-regular'] text-[1.375rem]/3 bg-white uppercase transition-transform duration-300">
+                            <p>matcha</p>
+                        </div>
+                        <img src="https://www.twoleavestea.com/cdn/shop/articles/Two_Leaves_May_25_Shoot-24_SQ.jpg?v=1780326557&width=600"
+                            alt="MATCHA" class="h-78 transition-transform duration-300">
+                    </div>
+                    <div class="section7-bottom px-4 py-7 font-['RobotoMono-regular'] text-[1rem] uppercase">
+                        <p>"nice" iced matcha latte</p>
+                    </div>
+                </div>
+
+                <div class="section7-top w-78 border bg-[#c0dbff] rounded-2xl overflow-hidden">
+                    <div class="h-78 bg-[#2a2857] relative flex justify-center overflow-hidden border-b">
+                        <div
+                            class="recipe absolute z-50 left-0 m-2 p-2 border rounded-lg font-['Midnight-regular'] text-[1.375rem]/3 bg-white uppercase transition-transform duration-300">
+                            <p>matcha</p>
+                        </div>
+                        <img src="https://www.twoleavestea.com/cdn/shop/articles/chef_s_matcha_mix_9ae88222-5d88-415f-a90d-4cd0e47af7d8.svg?v=1775654273&width=600"
+                            alt="MATCHA MIX" class="h-78 transition-transform duration-300">
+                    </div>
+                    <div class="section7-bottom px-4 py-7 font-['RobotoMono-regular'] text-[1rem] uppercase">
+                        <p>matcha energy balls</p>
+                    </div>
+                </div>
+
+                <div class="section7-top w-78 border bg-[#c0dbff] rounded-2xl overflow-hidden">
+                    <div class="h-78 bg-[#2a2857] relative flex justify-center overflow-hidden border-b">
+                        <div
+                            class="recipe absolute z-50 left-0 m-2 p-2 border rounded-lg font-['Midnight-regular'] text-[1.375rem]/3 bg-white uppercase transition-transform duration-300">
+                            <p>tea 101</p>
+                        </div>
+                        <img src="https://www.twoleavestea.com/cdn/shop/articles/ceremonial-matcha-tea-organic_5cd06e48-0fae-43a5-aee4-7d523da377a7.svg?v=1780325404&width=600"
+                            alt="tea 101" class="h-78 transition-transform duration-300">
+                    </div>
+                    <div class="section7-bottom px-4 py-7 font-['RobotoMono-regular'] text-[1rem] uppercase">
+                        <p>5 reasons to choose organic teas</p>
+                    </div>
+                </div>
+
+                <div class="section7-top w-78 border bg-[#c0dbff] rounded-2xl overflow-hidden">
+                    <div class="h-78 bg-[#2a2857] border-b relative flex justify-center overflow-hidden">
+                        <div
+                            class="recipe absolute z-50 left-0 m-2 p-2 border rounded-lg font-['Midnight-regular'] text-[1.375rem]/3 bg-white uppercase transition-transform duration-300">
+                            <p>matcha</p>
+                        </div>
+                        <img src="https://www.twoleavestea.com/cdn/shop/articles/easy_to_prepare_cold_d444ce3d-bb29-4de5-83ae-4aef3582392b.svg?v=1775655934&width=240"
+                            alt="ICED TEA" class="h-78 transition-transform duration-300">
+                    </div>
+                    <div class="section7-bottom px-4 py-7 font-['RobotoMono-regular'] text-[1rem] uppercase">
+                        <p>grinch latte</p>
+                    </div>
+                </div>
+
+                <div class="section7-top w-78 border bg-[#c0dbff] rounded-2xl overflow-hidden">
+                    <div class="h-78 bg-[#2a2857] border-b relative flex justify-center overflow-hidden">
+                        <div
+                            class="recipe absolute z-50 left-0 m-2 p-2 border rounded-lg font-['Midnight-regular'] text-[1.375rem]/3 bg-white uppercase transition-transform duration-300">
+                            <p>chai</p>
+                        </div>
+                        <img src="https://www.twoleavestea.com/cdn/shop/articles/easy_to_prepare_cold_d2bb63c1-ef3c-4bd5-ac42-ecce65535274.svg?v=1775654474&width=240"
+                            alt="PECAN PIE CHAI" class="h-78 transition-transform duration-300">
+                    </div>
+                    <div class="section7-bottom px-4 py-7 font-['RobotoMono-regular'] text-[1rem] uppercase">
+                        <p>pecan pie chai</p>
+                    </div>
+                </div>
+
+                <div class="section7-top w-78 border bg-[#c0dbff] rounded-2xl overflow-hidden">
+                    <div class="h-78 bg-[#2a2857] border-b relative flex justify-center overflow-hidden">
+                        <div
+                            class="recipe absolute z-50 left-0 m-2 p-2 border rounded-lg font-['Midnight-regular'] text-[1.375rem]/3 bg-white uppercase transition-transform duration-300">
+                            <p>chai</p>
+                        </div>
+                        <img src="https://www.twoleavestea.com/cdn/shop/articles/easy_to_prepare_cold_a1481296-482f-4c15-a022-cb3b312388d1.svg?v=1775656011&width=240"
+                            alt="SPICED APPLE CHAIDER" class="h-78 transition-transform duration-300">
+                    </div>
+                    <div class="section7-bottom px-4 py-7 font-['RobotoMono-regular'] text-[1rem] uppercase">
+                        <p>spiced apple chaider</p>
+                    </div>
+                </div>
+
+                <div class="section7-top w-78 border bg-[#c0dbff] rounded-2xl overflow-hidden">
+                    <div class="h-78 bg-[#2a2857] border-b relative flex justify-center overflow-hidden">
+                        <div
+                            class="recipe absolute z-50 left-0 m-2 p-2 border rounded-lg font-['Midnight-regular'] text-[1.375rem]/3 bg-white uppercase transition-transform duration-300">
+                            <p>chai</p>
+                        </div>
+                        <img src="https://www.twoleavestea.com/cdn/shop/articles/mountain-high-chai-naked-tea-pour_bc4facfe-d769-467b-9d98-1ca8bc3c10a5.svg?v=1775656147&width=600"
+                            alt="MOUNTAIN HIGH CHAI" class="h-78 transition-transform duration-300">
+                    </div>
+                    <div class="section7-bottom px-4 py-7 font-['RobotoMono-regular'] text-[1rem] uppercase">
+                        <p>mountain high chai horchata</p>
+                    </div>
+                </div>
+
+                <div class="section7-top w-78 border bg-[#c0dbff] rounded-2xl overflow-hidden">
+                    <div class="h-78 bg-[#2a2857] border-b relative flex justify-center overflow-hidden">
+                        <div
+                            class="recipe absolute z-50 left-0 m-2 p-2 border rounded-lg font-['Midnight-regular'] text-[1.375rem]/3 bg-white uppercase transition-transform duration-300">
+                            <p>tea 101</p>
+                        </div>
+                        <img src="https://www.twoleavestea.com/cdn/shop/articles/serving_powder_898afede-05d0-4bcf-bfa7-bfdb89c4c08d.svg?v=1773688431&width=600"
+                            alt="POWDERED LATTE" class="h-78 transition-transform duration-300">
+                    </div>
+                    <div class="section7-bottom px-4 py-7 font-['RobotoMono-regular'] text-[1rem] uppercase">
+                        <p>powdered latte mixes -vs- liquid concentrates</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section7-buttons">
+                <div class="control-set sc-1">
+                    <label for="section7-group2" class="scroll-btn next-btn">&#10095;</label>
+                </div>
+                <div class="control-set sc-2">
+                    <label for="section7-group1" class="scroll-btn prev-btn">&#10094;</label>
+                    <label for="section7-group3" class="scroll-btn next-btn">&#10095;</label>
+                </div>
+                <div class="control-set sc-3">
+                    <label for="section7-group2" class="scroll-btn prev-btn">&#10094;</label>
+                    <label for="section7-group4" class="scroll-btn next-btn">&#10095;</label>
+                </div>
+                <div class="control-set sc-4">
+                    <label for="section7-group3" class="scroll-btn prev-btn">&#10094;</label>
+                    <label for="section7-group5" class="scroll-btn next-btn">&#10095;</label>
+                </div>
+                <div class="control-set sc-5">
+                    <label for="section7-group4" class="scroll-btn prev-btn">&#10094;</label>
+                    <label for="section7-group6" class="scroll-btn next-btn">&#10095;</label>
+                </div>
+                <div class="control-set sc-6">
+                    <label for="section7-group5" class="scroll-btn prev-btn">&#10094;</label>
+                    <label for="section7-group7" class="scroll-btn next-btn">&#10095;</label>
+                </div>
+                <div class="control-set sc-7">
+                    <label for="section7-group6" class="scroll-btn prev-btn">&#10094;</label>
+                    <label for="section7-group8" class="scroll-btn next-btn">&#10095;</label>
+                </div>
+                <div class="control-set sc-8">
+                    <label for="section7-group7" class="scroll-btn prev-btn">&#10094;</label>
+                    <label for="section7-group9" class="scroll-btn next-btn">&#10095;</label>
+                </div>
+                <div class="control-set sc-9">
+                    <label for="section7-group8" class="scroll-btn prev-btn">&#10094;</label>
+                    <label for="section7-group10" class="scroll-btn prev-btn">&#10094;</label>
+                </div>
+                <div class="control-set sc-10">
+                    <label for="section7-group9" class="scroll-btn prev-btn">&#10094;</label>
+                    <label for="section7-group11" class="scroll-btn prev-btn">&#10094;</label>
+                </div>
+                <div class="control-set sc-11">
+                    <label for="section7-group11" class="scroll-btn prev-btn">&#10094;</label>
+
+                </div>
+            </div>
+            <div class="flex justify-center py-20">
+                <button
+                    class="border px-10 py-3 bg-[#2a2857] text-white font-semibold cursor-pointer active:scale-95 rounded-full hover:bg-white hover:text-black">Explore
+                    The Tea Journal</button>
+            </div>
+        </div>
+
+        <div class="section8 lg:relative lg:h-200 h-150 mb-15 overflow-hidden border">
+            <div class="background h-2/4 border lg:h-full lg:w-full">
+                <img src="https://www.twoleavestea.com/cdn/shop/files/Two_Leaves_Tea_Aug_25_Shoot-14x_SQ_1_d549e6bb-f1ad-4b36-a851-05e1af195a31.webp?v=1771593222&width=3200"
+                    alt="BACKGROUND" class="h-full w-full object-cover">
+            </div>
+            <div
+                class="tea-company lg:absolute lg:top-0 bg-[#f26412] lg:h-[85%] h-2/4 w-full lg:w-2/5 lg:border lg:rounded-2xl p-10 flex flex-col justify-between items-center-safe lg:items-start lg:m-10">
+                <p
+                    class="font-['Reckless'] text-[2.750rem]/15 lg:text-[3.750rem]/15 text-center lg:text-left text-white">
+                    Great Tea. <br /> In Good Company.</p>
+                <button
+                    class="bg-white max-w-fit px-20 border py-3 rounded-full hover:bg-[#2a2857] hover:text-white cursor-pointer">About
+                    us</button>
+            </div>
+        </div>
+
+        <div class="section9 bg-[#c0dbff] px-2 py-10">
+            <div class="section9-top lg:flex justify-between items-center-safe lg:px-10 lg:w-[80%] mx-auto">
+                <input type="text" placeholder="name@email.com"
+                    class="border rounded-xl p-4 w-full lg:w-2/5 bg-white outline-none">
+
+                <div class="social text-[2rem] my-5">
+                    <i class="ri-facebook-circle-fill border rounded-full p-2"></i>
+                    <i class="ri-instagram-fill border rounded-full p-2"></i>
+                    <i class="ri-linkedin-box-fill border rounded-full p-2"></i>
+                </div>
+            </div>
+
+            <div class="hidden lg:flex rounded-2xl bg-[#2a2857] p-10 flex flex-wrap">
+                <div class="footer-text w-[25%]">
+                    <h1 class="text-white font-['Reckless'] text-[1.5rem] pb-2">Tea Varieties</h1>
+                    <p class="font-['Figtree'] text-[1.25rem] text-gray-500">Whole Leaf Tea Sachets</p>
+                    <p class="font-['Figtree'] text-[1.25rem] text-gray-500">Pure Matcha</p>
+                    <p class="font-['Figtree'] text-[1.25rem] text-gray-500">Tea Lattes</p>
+                    <p class="font-['Figtree'] text-[1.25rem] text-gray-500">Iced Tea</p>
+                </div>
+                <div class="footer-text w-[25%]">
+                    <h1 class="text-white font-['Reckless'] text-[1.5rem] pb-2">Collections</h1>
+                    <p class="font-['Figtree'] text-[1.25rem] text-gray-500">Matcha</p>
+                    <p class="font-['Figtree'] text-[1.25rem] text-gray-500">Chai</p>
+                    <p class="font-['Figtree'] text-[1.25rem] text-gray-500">Organic Tea</p>
+                    <p class="font-['Figtree'] text-[1.25rem] text-gray-500">Naked Tea Sachets</p>
+                    <p class="font-['Figtree'] text-[1.25rem] text-gray-500">Black Tea</p>
+                    <p class="font-['Figtree'] text-[1.25rem] text-gray-500">Green Tea</p>
+                    <p class="font-['Figtree'] text-[1.25rem] text-gray-500">Herbal Tea</p>
+                    <p class="font-['Figtree'] text-[1.25rem] text-gray-500">Caffeine-Free</p>
+                    <p class="font-['Figtree'] text-[1.25rem] text-gray-500">Gift & Samplers</p>
+                </div>
+                <div class="footer-text w-[25%]">
+                    <h1 class="text-white font-['Reckless'] text-[1.5rem] pb-2">Lattes</h1>
+                    <p class="font-['Figtree'] text-[1.25rem] text-gray-500">Nice Matcha</p>
+                    <p class="font-['Figtree'] text-[1.25rem] text-gray-500">Barista Matcha</p>
+                    <p class="font-['Figtree'] text-[1.25rem] text-gray-500">Nice Chai</p>
+                    <p class="font-['Figtree'] text-[1.25rem] text-gray-500">Barista Chai</p>
+                    <p class="font-['Figtree'] text-[1.25rem] text-gray-500">Two Roots Golden Latte</p>
+                </div>
+                <div class="footer-text w-[25%]">
+                    <h1 class="text-white font-['Reckless'] text-[1.5rem] pb-2">Learn</h1>
+                    <p class="font-['Figtree'] text-[1.25rem] text-gray-500">Our Story</p>
+                    <p class="font-['Figtree'] text-[1.25rem] text-gray-500">Our Spirit</p>
+                    <p class="font-['Figtree'] text-[1.25rem] text-gray-500">FAQ</p>
+                    <p class="font-['Figtree'] text-[1.25rem] text-gray-500">Reviews</p>
+                </div>
+                <div class="footer-text w-[25%]">
+                    <h1 class="text-white font-['Reckless'] text-[1.5rem] pb-2">Tea Journal</h1>
+                    <p class="font-['Figtree'] text-[1.25rem] text-gray-500">All Articles</p>
+                    <p class="font-['Figtree'] text-[1.25rem] text-gray-500">Tea 101</p>
+                    <p class="font-['Figtree'] text-[1.25rem] text-gray-500">Recipes</p>
+                    <p class="font-['Figtree'] text-[1.25rem] text-gray-500">Sustainability</p>
+                </div>
+                <div class="footer-text w-[25%]">
+                    <h1 class="text-white font-['Reckless'] text-[1.5rem] pb-2">Support</h1>
+                    <p class="font-['Figtree'] text-[1.25rem] text-gray-500">Contact</p>
+                    <p class="font-['Figtree'] text-[1.25rem] text-gray-500">My Account</p>
+                    <p class="font-['Figtree'] text-[1.25rem] text-gray-500">Loyal-Tea</p>
+                    <p class="font-['Figtree'] text-[1.25rem] text-gray-500">Shipping & Returns</p>
+                    <p class="font-['Figtree'] text-[1.25rem] text-gray-500">Privacy Policy</p>
+                    <p class="font-['Figtree'] text-[1.25rem] text-gray-500">Terms & Conditions</p>
+                </div>
+                <div class="footer-text w-[25%]">
+                    <h1 class="text-white font-['Reckless'] text-[1.5rem] pb-2">Cafe & WholeSale Partners</h1>
+                    <p class="font-['Figtree'] text-[1.25rem] text-gray-500">Cafe & Wholesale Partners</p>
+                    <p class="font-['Figtree'] text-[1.25rem] text-gray-500">Wholesale Login</p>
+                    <p class="font-['Figtree'] text-[1.25rem] text-gray-500">Product & Media Files</p>
+                    <p class="font-['Figtree'] text-[1.25rem] text-gray-500">Displays & Starter Kits</p>
+                </div>
+            </div>
+
+            <div class="lg:hidden w-full max-w-2xl mx-auto space-y-2 bg-[#2a2857] p-5 rounded-lg">
+
+                <div class="overflow-hidden">
+                    <input type="checkbox" id="accordion1" class="peer hidden">
+                    <label for="accordion1"
+                        class="flex px-4 py-3 border-b border-white justify-between items-center cursor-pointer select-none">
+                        <p class="capitalize font-['Reckless'] text-[1.5rem] text-white">Tea Varieties</p>
+                        <span
+                            class="arrow transition-transform duration-300 peer-checked:rotate-180 font-['Reckless'] text-[2.2rem]/9 rounded-full bg-[#c0dbff]"><i
+                                class="ri-arrow-drop-down-line"></i></span>
+                    </label>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out peer-checked:max-h-40">
+                        <div class="footer-text p-4 border-t font-['Figtree'] text-[1.125rem] text-stone-400">
+                            <p>Whole Leaf Tea Sachets</p>
+                            <p>Pure Matcha</p>
+                            <p>Tea Lattes</p>
+                            <p>Iced Tea</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="overflow-hidden">
+                    <input type="checkbox" id="accordion2" class="peer hidden">
+                    <label for="accordion2"
+                        class="flex px-4 py-3 border-b border-white justify-between items-center cursor-pointer select-none">
+                        <p class="capitalize font-['Reckless'] text-[1.5rem] text-white">Collections</p>
+                        <span
+                            class="arrow transition-transform duration-300 peer-checked:rotate-180 font-['Reckless'] text-[2.2rem]/9 rounded-full bg-[#c0dbff]"><i
+                                class="ri-arrow-drop-down-line"></i></span>
+                    </label>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out peer-checked:max-h-40">
+                        <div class="footer-text p-4 border-t font-['Figtree'] text-[1.125rem] text-stone-400">
+                            <p>Matcha</p>
+                            <p>Chai</p>
+                            <p>Organic Tea</p>
+                            <p>Naked Tea Sachets</p>
+                            <p>Black Tea</p>
+                            <p>Green Tea</p>
+                            <p>Herbal Tea</p>
+                            <p>Caffeine-Free</p>
+                            <p>Gift & Samplers</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="overflow-hidden">
+                    <input type="checkbox" id="accordion3" class="peer hidden">
+                    <label for="accordion3"
+                        class="flex px-4 py-3 border-b border-white justify-between items-center cursor-pointer select-none">
+                        <p class="capitalize font-['Reckless'] text-[1.5rem] text-white">Lattes</p>
+                        <span
+                            class="arrow transition-transform duration-300 peer-checked:rotate-180 font-['Reckless'] text-[2.2rem]/9 rounded-full bg-[#c0dbff]"><i
+                                class="ri-arrow-drop-down-line"></i></span>
+                    </label>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out peer-checked:max-h-40">
+                        <div class="footer-text p-4 border-t font-['Figtree'] text-[1.125rem] text-stone-400">
+                            <p>Nice Matcha</p>
+                            <p>Barista Matcha</p>
+                            <p>Nice Chai</p>
+                            <p>Barista Chai</p>
+                            <p>Two Roots Golden Latte</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="overflow-hidden">
+                    <input type="checkbox" id="accordion4" class="peer hidden">
+                    <label for="accordion4"
+                        class="flex px-4 py-3 border-b border-white justify-between items-center cursor-pointer select-none">
+                        <p class="capitalize font-['Reckless'] text-[1.5rem] text-white">Learn</p>
+                        <span
+                            class="arrow transition-transform duration-300 peer-checked:rotate-180 font-['Reckless'] text-[2.2rem]/9 rounded-full bg-[#c0dbff]"><i
+                                class="ri-arrow-drop-down-line"></i></span>
+                    </label>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out peer-checked:max-h-40">
+                        <div class="footer-text p-4 border-t font-['Figtree'] text-[1.125rem] text-stone-400">
+                            <p>Our Story</p>
+                            <p>Our Spirit</p>
+                            <p>FAQ</p>
+                            <p>Reviews</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="overflow-hidden">
+                    <input type="checkbox" id="accordion5" class="peer hidden">
+                    <label for="accordion5"
+                        class="flex px-4 py-3 border-b border-white justify-between items-center cursor-pointer select-none">
+                        <p class="capitalize font-['Reckless'] text-[1.5rem] text-white">Tea Journal</p>
+                        <span
+                            class="arrow transition-transform duration-300 peer-checked:rotate-180 font-['Reckless'] text-[2.2rem]/9 rounded-full bg-[#c0dbff]"><i
+                                class="ri-arrow-drop-down-line"></i></span>
+                    </label>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out peer-checked:max-h-40">
+                        <div class="footer-text p-4 border-t font-['Figtree'] text-[1.125rem] text-stone-400">
+                            <p>All Articles</p>
+                            <p>Tea 101</p>
+                            <p>Recipes</p>
+                            <p>Sustainability</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="overflow-hidden">
+                    <input type="checkbox" id="accordion6" class="peer hidden">
+                    <label for="accordion6"
+                        class="flex px-4 py-3 border-b border-white justify-between items-center cursor-pointer select-none">
+                        <p class="capitalize font-['Reckless'] text-[1.5rem] text-white">Suport</p>
+                        <span
+                            class="arrow transition-transform duration-300 peer-checked:rotate-180 font-['Reckless'] text-[2.2rem]/9 rounded-full bg-[#c0dbff]"><i
+                                class="ri-arrow-drop-down-line"></i></span>
+                    </label>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out peer-checked:max-h-40">
+                        <div class="footer-text p-4 border-t font-['Figtree'] text-[1.125rem] text-stone-400">
+                            <p>Contact</p>
+                            <p>My Account</p>
+                            <p>Loyal-Tea</p>
+                            <p>Shipping & Returns</p>
+                            <p>Privacy Policy</p>
+                            <p>Terms & Conditions</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="overflow-hidden">
+                    <input type="checkbox" id="accordion7" class="peer hidden">
+                    <label for="accordion7"
+                        class="flex px-4 py-3 justify-between items-center cursor-pointer select-none">
+                        <p class="capitalize font-['Reckless'] text-[1.5rem] text-white">Cafe & WholeSale Partners</p>
+                        <span
+                            class="arrow transition-transform duration-300 peer-checked:rotate-180 font-['Reckless'] text-[2.2rem]/9 rounded-full bg-[#c0dbff]"><i
+                                class="ri-arrow-drop-down-line"></i></span>
+                    </label>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out peer-checked:max-h-40">
+                        <div class="footer-text p-4 border-t font-['Figtree'] text-[1.125rem] text-stone-400">
+                            <p>Cafe & Wholesale Partners</p>
+                            <p>Wholesale Login</p>
+                            <p>Product & Media Files</p>
+                            <p>Displays & Starter Kits</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <div class="footer">
+                <img src="./assets/footer.jpg" alt="FOOTER">
+                <p class="font-[RobotoMono-regular] w-1/6 mx-auto text-[0.750rem] uppercase text-center">&copy; two leaves and a bud 2026 site by Ved Prakash chaubey</p>
+            </div>
+        </div>
+
+    </main>
+</body>
+
+</html>
